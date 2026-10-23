@@ -4,145 +4,152 @@
 ![JavaFX](https://img.shields.io/badge/JavaFX-Desktop-blue?style=for-the-badge)
 ![Maven](https://img.shields.io/badge/Maven-Build-orange?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-lightblue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-En%20développement-yellow?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)
 
 ---
 
-## 📌 Présentation
+## 📌 Overview
 
-**ChronicCare** est une application desktop développée avec **JavaFX**, dédiée au suivi médical, au bien-être, à la nutrition et au coaching.
+**ChronicCare** is a desktop application developed with **JavaFX**, designed for healthcare monitoring, wellness, nutrition, and coaching.
 
-L’application regroupe plusieurs modules autour du suivi patient, des rendez-vous, des consultations nutritionnelles, des événements, des exercices, du forum, des notifications, du paiement et de l’assistance par intelligence artificielle.
+The application brings together several modules covering patient monitoring, appointments, nutrition consultations, events, exercises, forums, notifications, payments, and AI-powered assistance.
 
 ---
 
-## 👥 Rôles de l’application
+## 👥 Application Roles
 
-| Rôle | Description |
+| Role | Description |
 |---|---|
-| `Admin` | Supervise la plateforme, les utilisateurs, les statistiques et l’audit |
-| `Patient` | Suit son état de santé, ses activités, ses rendez-vous et ses recommandations |
-| `Coach` | Gère les événements, les exercices et les suggestions IA |
-| `Nutritionniste` | Gère les rendez-vous nutritionnels et les consultations |
+| `Admin` | Oversees the platform, users, statistics, and auditing |
+| `Patient` | Tracks health status, activities, appointments, and recommendations |
+| `Coach` | Manages events, exercises, and AI-generated suggestions |
+| `Nutritionist` | Manages nutrition appointments and consultations |
 
 ---
 
-## ✨ Fonctionnalités principales
+## ✨ Main Features
 
-### 🔐 Authentification et gestion des utilisateurs
+### 🔐 Authentication and User Management
 
-- Connexion des utilisateurs
-- Gestion des rôles
-- Accès différencié selon le profil utilisateur
-- Administration des comptes
-
----
-
-### 🧑‍⚕️ Suivi patient
-
-- Suivi de l’état du patient
-- Suivi des activités
-- Historique personnel
-- Recommandations personnalisées
-- Consultation du profil patient
+- User login
+- Role management
+- Role-based access to application features
+- Account administration
 
 ---
 
-### 🥗 Module nutrition
+### 🧑‍⚕️ Patient Monitoring
 
-- Prise de rendez-vous par le patient
-- Validation des rendez-vous par le nutritionniste
-- Refus ou replanification des rendez-vous
-- Création de consultations nutritionnelles
-- Génération d’un brouillon de consultation avec **Gemini**
-- Intégration de **Open Food Facts**
-
----
-
-### 🏃 Module coach
-
-- Création et modification d’événements
-- Création et modification d’exercices
-- Suggestions de descriptions avec **OpenAI**
-- Gestion des activités liées au bien-être et au coaching
+- Monitor patient health status
+- Track activities
+- Access personal history
+- Receive personalized recommendations
+- View patient profiles
 
 ---
 
-### 💬 Forum et services intégrés
+### 🥗 Nutrition Module
 
-- Forum et publications
+- Appointment booking by patients
+- Appointment approval by nutritionists
+- Appointment rejection or rescheduling
+- Creation of nutrition consultations
+- Generation of consultation drafts using **Gemini**
+- Integration with **Open Food Facts**
+
+---
+
+### 🏃 Coach Module
+
+- Create and edit events
+- Create and edit exercises
+- Generate description suggestions using **OpenAI**
+- Manage activities related to wellness and coaching
+
+---
+
+### 💬 Forum and Integrated Services
+
+- Forum and posts
 - Notifications
-- Météo pour les événements
-- Paiement avec Stripe
+- Weather information for events
+- Stripe payments
 - Email / SMTP
-- OAuth Google
+- Google OAuth
 
 ---
 
-## 🤖 Intelligence artificielle
+## 🤖 Artificial Intelligence
 
-| IA | Utilisation |
+| AI Service | Use Case |
 |---|---|
-| **OpenAI** | Génération de descriptions pour les événements et exercices |
-| **Gemini** | Génération de brouillons pour les consultations nutritionnelles |
+| **OpenAI** | Generates descriptions for events and exercises |
+| **Gemini** | Generates drafts for nutrition consultations |
 
 ---
 
-## 🛠️ Technologies utilisées
+## 🛠️ Technologies Used
 
-| Technologie | Utilisation |
+| Technology | Purpose |
 |---|---|
-| Java 17 | Langage principal |
-| JavaFX | Interface desktop |
-| Maven | Gestion du projet et des dépendances |
-| MySQL | Base de données |
-| Gson | Manipulation des données JSON |
-| OpenAI API | Suggestions IA |
-| Gemini API | Génération de contenu nutritionnel |
-| Open Food Facts API | Données nutritionnelles |
-| Stripe API | Paiement en ligne |
-| Jakarta Mail | Envoi d’emails |
-| Google OAuth | Authentification Google |
+| Java 17 | Main programming language |
+| JavaFX | Desktop user interface |
+| Maven | Project and dependency management |
+| MySQL | Database |
+| Gson | JSON data processing |
+| OpenAI API | AI-powered suggestions |
+| Gemini API | Nutrition-related content generation |
+| Open Food Facts API | Nutritional data |
+| Stripe API | Online payments |
+| Jakarta Mail | Email delivery |
+| Google OAuth | Google authentication |
 
 ---
 
-## 📁 Structure du projet
+## 📁 Project Structure
 
 ```text
-src/main/java          Code source Java
-src/main/resources     Fichiers FXML, CSS et ressources UI
-config/                Fichiers de configuration locaux
-sql/                   Scripts SQL utilitaires
-uploads/               Fichiers uploadés
-qrcodes/               Images QR générées
-target/                Build compilé généré par Maven
+src/main/java          Java source code
+src/main/resources     FXML files, CSS, and UI resources
+config/                Local configuration files
+sql/                   Utility SQL scripts
+uploads/               Uploaded files
+qrcodes/               Generated QR code images
+target/                Compiled build output generated by Maven
 ```
 
 ---
 
-## ▶️ Lancement du projet
+## ▶️ Running the Project
 
-### Prérequis
+### Prerequisites
 
-Avant de lancer le projet, il faut avoir :
+Before running the project, make sure you have:
 
 - JDK 17
 - Maven
-- MySQL actif
-- Une base de données ChronicCare configurée
+- MySQL running
+- A configured ChronicCare database
 
 ---
 
-### Commandes utiles
+### Useful Commands
+
+Compile the project:
 
 ```bash
 mvn clean compile
+```
+
+Run the JavaFX application:
+
+```bash
 mvn javafx:run
 ```
 
 ---
 
-### Classe principale
+### Main Application Class
 
 ```text
 com.chroniccare.MainApp
@@ -152,21 +159,21 @@ com.chroniccare.MainApp
 
 ## ⚙️ Configuration
 
-### Base de données
+### Database
 
-Copier le fichier :
+Copy the following file:
 
 ```text
 db.properties.example
 ```
 
-Puis le renommer en :
+Rename the copy to:
 
 ```text
 db.properties
 ```
 
-Exemple de configuration :
+Example configuration:
 
 ```properties
 db.url=jdbc:mysql://localhost:3306/chroniccare?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
@@ -178,16 +185,16 @@ db.password=
 
 ### Gemini
 
-Fichier de configuration :
+Configuration file:
 
 ```text
 config/gemini.properties
 ```
 
-Exemple :
+Example:
 
 ```properties
-gemini.apiKey=VOTRE_CLE_GEMINI
+gemini.apiKey=YOUR_GEMINI_API_KEY
 gemini.model=gemini-2.5-flash
 ```
 
@@ -195,17 +202,17 @@ gemini.model=gemini-2.5-flash
 
 ### OpenAI
 
-Fichiers possibles :
+Possible configuration files:
 
 ```text
 openai.properties
 openai2.properties
 ```
 
-Exemple :
+Example:
 
 ```properties
-OPENAI_API_KEY=VOTRE_CLE_OPENAI
+OPENAI_API_KEY=YOUR_OPENAI_API_KEY
 CC_OPENAI_MODEL=gpt-5.4-mini
 OPENAI_API_URL=https://api.openai.com/v1/responses
 ```
@@ -214,85 +221,88 @@ OPENAI_API_URL=https://api.openai.com/v1/responses
 
 ### Email / SMTP
 
-Fichiers possibles :
+Possible configuration files:
 
 ```text
 smtp.properties
 smtp2.properties
 ```
 
-Exemple Gmail SMTP :
+Example Gmail SMTP configuration:
 
 ```properties
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
-SMTP_USER=votre_email@gmail.com
-SMTP_FROM=votre_email@gmail.com
-SMTP_PASSWORD=mot_de_passe_application
+SMTP_USER=your_email@gmail.com
+SMTP_FROM=your_email@gmail.com
+SMTP_PASSWORD=your_app_password
 SMTP_FROM_NAME=ChronicCare
 ```
 
-> Pour Gmail, utilisez un mot de passe d’application.  
-> Ne mettez jamais votre mot de passe Gmail principal dans le projet.
+> For Gmail, use an app password.
+>
+> Never store your main Gmail account password in the project.
 
 ---
 
 ### Google OAuth
 
-Fichier de configuration :
+Configuration file:
 
 ```text
 google-oauth.properties
 ```
 
+Configure your Google OAuth credentials according to the application's implementation.
+
 ---
 
-## 🧩 Modules par rôle
+## 🧩 Role-Based Modules
 
 ### 👨‍💼 Admin
 
-- Gestion des utilisateurs
-- Consultation des données patient
-- Gestion des rendez-vous nutritionnels
-- Statistiques
-- Audit
+- User management
+- Access to patient data
+- Nutrition appointment management
+- Statistics
+- Auditing
 
 ---
 
 ### 🧑‍⚕️ Patient
 
-- Gestion du profil
-- Prise de rendez-vous
-- Consultation du suivi personnel
-- Accès aux consultations
-- Participation aux événements
+- Profile management
+- Appointment booking
+- Access to personal health monitoring
+- Access to consultations
+- Event participation
 
 ---
 
 ### 🏃 Coach
 
-- Gestion des événements
-- Gestion des exercices
-- Suggestions IA avec OpenAI
+- Event management
+- Exercise management
+- AI-powered suggestions using OpenAI
 
 ---
 
-### 🥗 Nutritionniste
+### 🥗 Nutritionist
 
-- File des demandes de rendez-vous
-- Validation, refus ou replanification des rendez-vous
-- Création de consultations nutritionnelles
-- Suggestions avec Gemini
+- Appointment request queue
+- Appointment approval, rejection, or rescheduling
+- Creation of nutrition consultations
+- AI-powered suggestions using Gemini
 
 ---
 
-## ⚠️ Remarques importantes
+## ⚠️ Important Notes
 
-- Le projet doit être lancé avec **Java 17**.
-- Certains modules dépendent de clés API locales non versionnées.
-- Les fichiers contenant des secrets ne doivent pas être envoyés sur GitHub.
-- Le dossier `target/` contient les classes compilées et peut être régénéré avec Maven.
-- Si l’IDE garde une ancienne version du projet, relancer :
+- The project must run with **Java 17**.
+- Some modules depend on local API keys that are not tracked by version control.
+- Files containing secrets must never be uploaded to GitHub.
+- The `target/` directory contains compiled classes and build artifacts and can be regenerated using Maven.
+- If your IDE retains an outdated version of the project, run:
 
 ```bash
 mvn clean compile
@@ -300,6 +310,6 @@ mvn clean compile
 
 ---
 
-## 👤 Auteurs
+## 👤 Authors
 
-Projet **ChronicCare** réalisé comme application JavaFX multi-modules dédiée au suivi santé, à la nutrition, au coaching et au bien-être.
+**ChronicCare** is a multi-module JavaFX desktop application developed to support healthcare monitoring, nutrition, coaching, and wellness.
