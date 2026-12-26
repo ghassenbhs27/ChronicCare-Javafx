@@ -21,6 +21,7 @@ The application brings together several modules covering patient monitoring, app
 ### 📅 Event Management
 
 **Event Details**
+
 <img src="docs/images/detail_evenement.png" width="600" alt="Event Details">
 
 **My Events**
