@@ -21,27 +21,26 @@ The application brings together several modules covering patient monitoring, app
 ### 📅 Event Management
 
 **Event Details**
-
-<img src="detail_evenement.png" width="600" alt="Event Details">
+<img src="docs/images/detail_evenement.png" width="600" alt="Event Details">
 
 **My Events**
 
-<img src="mes_evenements.png" width="600" alt="My Events">
+<img src="docs/images/mes_evenements.png" width="600" alt="My Events">
 
 **My Registrations**
 
-<img src="mes_inscriptions.png" width="600" alt="My Registrations">
+<img src="docs/images/mes_inscriptions.png" width="600" alt="My Registrations">
 
 **Edit Event**
 
-<img src="modifier_evenement.png" width="600" alt="Edit Event">
+<img src="docs/images/modifier_evenement.png" width="600" alt="Edit Event">
 
 
 ### 💪 Exercise Management
 
 **Edit Exercise**
 
-<img src="modifier_exercice.png" width="600" alt="Edit Exercise">
+<img src="docs/images/modifier_exercice.png" width="600" alt="Edit Exercise">
 
 ---
 
